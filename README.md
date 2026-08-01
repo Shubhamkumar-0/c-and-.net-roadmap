@@ -7,6 +7,8 @@ A comprehensive course covering **C# Programming, ASP.NET Core MVC, SQL Server, 
 ---
 
 ## 📚 Course Syllabus
+<img width="375" height="272" alt="image" src="https://github.com/user-attachments/assets/50fbb5bf-c789-4ad7-9d83-23a1c3ec4f3b" />
+
 
 ### 📖 Unit I – Introduction to .NET and C#
 
